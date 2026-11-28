@@ -1,0 +1,6 @@
+{
+  "name": "BAUST CSE Fest Smart Lost & Found",
+  "description": "Normalized PostgreSQL-backed Smart Lost & Found Management System for BAUST CSE Fest with RBAC, item matching, claim verification, and atomic handovers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
